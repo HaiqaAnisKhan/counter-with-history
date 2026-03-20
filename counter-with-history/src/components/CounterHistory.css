@@ -1,0 +1,61 @@
+.container{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    width:350px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.title{
+    margin-bottom:20px;
+    color:#333;
+}
+
+.count{
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+button{
+    border:none;
+    padding:10px 14px;
+    border-radius:6px;
+    color:white;
+    cursor:pointer;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.increment{
+    background:#28a745;
+}
+
+.decrement{
+    background:#dc3545;
+}
+
+.reset, .clear{
+    background:#6c757d;
+}
+
+.history{
+    max-height:120px;
+    overflow-y:auto;
+    border-top:1px solid #ddd;
+    padding-top:10px;
+}
+
+.history-item{
+    background:#f1f1f1;
+    padding:6px;
+    margin:4px 0;
+    border-radius:4px;
+}
